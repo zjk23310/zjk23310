@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="511" viewBox="0 0 720 511">
+<rect x="1" y="1" width="718" height="509" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="24" y="36" font-size="22" font-weight="600" fill="#24292f">Weekly App Usage</text>
+<text x="24" y="60" font-size="13" fill="#57606a">2026-11-26 — 2026-12-02 | ManicTime</text>
+<text x="24" y="90" font-size="14" fill="#24292f">Microsoft Edge</text>
+<text x="696" y="90" font-size="14" text-anchor="end" fill="#24292f">19.67 hrs</text>
+<rect x="24" y="99" width="672" height="10" rx="5" fill="#eaeef2"/>
+<rect x="24" y="99" width="672.00" height="10" rx="5" fill="#0969da"/>
+<text x="24" y="137" font-size="14" fill="#24292f">Obsidian</text>
+<text x="696" y="137" font-size="14" text-anchor="end" fill="#24292f">7.85 hrs</text>
+<rect x="24" y="146" width="672" height="10" rx="5" fill="#eaeef2"/>
+<rect x="24" y="146" width="268.19" height="10" rx="5" fill="#0969da"/>
+<text x="24" y="184" font-size="14" fill="#24292f">Super Productivity</text>
+<text x="696" y="184" font-size="14" text-anchor="end" fill="#24292f">6.69 hrs</text>
+<rect x="24" y="193" width="672" height="10" rx="5" fill="#eaeef2"/>
+<rect x="24" y="193" width="228.56" height="10" rx="5" fill="#0969da"/>
+<text x="24" y="231" font-size="14" fill="#24292f">Codex</text>
+<text x="696" y="231" font-size="14" text-anchor="end" fill="#24292f">4.56 hrs</text>
+<rect x="24" y="240" width="672" height="10" rx="5" fill="#eaeef2"/>
+<rect x="24" y="240" width="155.79" height="10" rx="5" fill="#0969da"/>
+<text x="24" y="278" font-size="14" fill="#24292f">cs2</text>
+<text x="696" y="278" font-size="14" text-anchor="end" fill="#24292f">2.64 hrs</text>
+<rect x="24" y="287" width="672" height="10" rx="5" fill="#eaeef2"/>
+<rect x="24" y="287" width="90.19" height="10" rx="5" fill="#0969da"/>
+<text x="24" y="325" font-size="14" fill="#24292f">QQ</text>
+<text x="696" y="325" font-size="14" text-anchor="end" fill="#24292f">2.52 hrs</text>
+<rect x="24" y="334" width="672" height="10" rx="5" fill="#eaeef2"/>
+<rect x="24" y="334" width="86.09" height="10" rx="5" fill="#0969da"/>
+<text x="24" y="372" font-size="14" fill="#24292f">WPS Office</text>
+<text x="696" y="372" font-size="14" text-anchor="end" fill="#24292f">1.98 hrs</text>
+<rect x="24" y="381" width="672" height="10" rx="5" fill="#eaeef2"/>
+<rect x="24" y="381" width="67.64" height="10" rx="5" fill="#0969da"/>
+<text x="24" y="419" font-size="14" fill="#24292f">Visual Studio Code</text>
+<text x="696" y="419" font-size="14" text-anchor="end" fill="#24292f">1.07 hrs</text>
+<rect x="24" y="428" width="672" height="10" rx="5" fill="#eaeef2"/>
+<rect x="24" y="428" width="36.56" height="10" rx="5" fill="#0969da"/>
+<text x="696" y="491" font-size="12" text-anchor="end" fill="#57606a">Automatically updated daily</text>
+</g>
+</svg>
