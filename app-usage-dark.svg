@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="511" viewBox="0 0 720 511">
-<rect x="1" y="1" width="718" height="509" rx="12" fill="#0d1117" stroke="#30363d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="605" viewBox="0 0 720 605">
+<rect x="1" y="1" width="718" height="603" rx="12" fill="#0d1117" stroke="#30363d"/>
 <g font-family="Segoe UI, Arial, sans-serif">
 <text x="24" y="36" font-size="22" font-weight="600" fill="#e6edf3">Weekly App Usage</text>
 <text x="24" y="60" font-size="13" fill="#8b949e">2026-11-26 — 2026-12-02 | ManicTime</text>
@@ -35,6 +35,14 @@
 <text x="696" y="419" font-size="14" text-anchor="end" fill="#e6edf3">1.07 hrs</text>
 <rect x="24" y="428" width="672" height="10" rx="5" fill="#21262d"/>
 <rect x="24" y="428" width="36.56" height="10" rx="5" fill="#58a6ff"/>
-<text x="696" y="491" font-size="12" text-anchor="end" fill="#8b949e">Automatically updated daily</text>
+<text x="24" y="466" font-size="14" fill="#e6edf3">Weixin</text>
+<text x="696" y="466" font-size="14" text-anchor="end" fill="#e6edf3">1.03 hrs</text>
+<rect x="24" y="475" width="672" height="10" rx="5" fill="#21262d"/>
+<rect x="24" y="475" width="35.19" height="10" rx="5" fill="#58a6ff"/>
+<text x="24" y="513" font-size="14" fill="#e6edf3">Steam Client WebHelper</text>
+<text x="696" y="513" font-size="14" text-anchor="end" fill="#e6edf3">0.83 hrs</text>
+<rect x="24" y="522" width="672" height="10" rx="5" fill="#21262d"/>
+<rect x="24" y="522" width="28.36" height="10" rx="5" fill="#58a6ff"/>
+<text x="696" y="585" font-size="12" text-anchor="end" fill="#8b949e">Automatically updated daily</text>
 </g>
 </svg>
