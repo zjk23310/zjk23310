@@ -2,47 +2,47 @@
 <rect x="1" y="1" width="718" height="603" rx="12" fill="#0d1117" stroke="#30363d"/>
 <g font-family="Segoe UI, Arial, sans-serif">
 <text x="24" y="36" font-size="22" font-weight="600" fill="#e6edf3">Weekly App Usage</text>
-<text x="24" y="60" font-size="13" fill="#8b949e">2026-11-29 — 2026-12-05 | ManicTime</text>
+<text x="24" y="60" font-size="13" fill="#8b949e">2026-11-30 — 2026-12-06 | ManicTime</text>
 <text x="24" y="90" font-size="14" fill="#e6edf3">Microsoft Edge</text>
-<text x="696" y="90" font-size="14" text-anchor="end" fill="#e6edf3">20.59 hrs</text>
+<text x="696" y="90" font-size="14" text-anchor="end" fill="#e6edf3">20.18 hrs</text>
 <rect x="24" y="99" width="672" height="10" rx="5" fill="#21262d"/>
 <rect x="24" y="99" width="672.00" height="10" rx="5" fill="#58a6ff"/>
 <text x="24" y="137" font-size="14" fill="#e6edf3">Obsidian</text>
-<text x="696" y="137" font-size="14" text-anchor="end" fill="#e6edf3">6.53 hrs</text>
+<text x="696" y="137" font-size="14" text-anchor="end" fill="#e6edf3">6.16 hrs</text>
 <rect x="24" y="146" width="672" height="10" rx="5" fill="#21262d"/>
-<rect x="24" y="146" width="213.12" height="10" rx="5" fill="#58a6ff"/>
-<text x="24" y="184" font-size="14" fill="#e6edf3">Super Productivity</text>
-<text x="696" y="184" font-size="14" text-anchor="end" fill="#e6edf3">4.49 hrs</text>
+<rect x="24" y="146" width="205.13" height="10" rx="5" fill="#58a6ff"/>
+<text x="24" y="184" font-size="14" fill="#e6edf3">Codex</text>
+<text x="696" y="184" font-size="14" text-anchor="end" fill="#e6edf3">4.28 hrs</text>
 <rect x="24" y="193" width="672" height="10" rx="5" fill="#21262d"/>
-<rect x="24" y="193" width="146.54" height="10" rx="5" fill="#58a6ff"/>
-<text x="24" y="231" font-size="14" fill="#e6edf3">Codex</text>
-<text x="696" y="231" font-size="14" text-anchor="end" fill="#e6edf3">4.41 hrs</text>
+<rect x="24" y="193" width="142.53" height="10" rx="5" fill="#58a6ff"/>
+<text x="24" y="231" font-size="14" fill="#e6edf3">Super Productivity</text>
+<text x="696" y="231" font-size="14" text-anchor="end" fill="#e6edf3">4.05 hrs</text>
 <rect x="24" y="240" width="672" height="10" rx="5" fill="#21262d"/>
-<rect x="24" y="240" width="143.93" height="10" rx="5" fill="#58a6ff"/>
+<rect x="24" y="240" width="134.87" height="10" rx="5" fill="#58a6ff"/>
 <text x="24" y="278" font-size="14" fill="#e6edf3">WPS Office</text>
-<text x="696" y="278" font-size="14" text-anchor="end" fill="#e6edf3">3.30 hrs</text>
+<text x="696" y="278" font-size="14" text-anchor="end" fill="#e6edf3">3.48 hrs</text>
 <rect x="24" y="287" width="672" height="10" rx="5" fill="#21262d"/>
-<rect x="24" y="287" width="107.70" height="10" rx="5" fill="#58a6ff"/>
-<text x="24" y="325" font-size="14" fill="#e6edf3">cs2</text>
-<text x="696" y="325" font-size="14" text-anchor="end" fill="#e6edf3">2.49 hrs</text>
+<rect x="24" y="287" width="115.89" height="10" rx="5" fill="#58a6ff"/>
+<text x="24" y="325" font-size="14" fill="#e6edf3">QQ</text>
+<text x="696" y="325" font-size="14" text-anchor="end" fill="#e6edf3">1.48 hrs</text>
 <rect x="24" y="334" width="672" height="10" rx="5" fill="#21262d"/>
-<rect x="24" y="334" width="81.27" height="10" rx="5" fill="#58a6ff"/>
+<rect x="24" y="334" width="49.28" height="10" rx="5" fill="#58a6ff"/>
 <text x="24" y="372" font-size="14" fill="#e6edf3">Visual Studio Code</text>
-<text x="696" y="372" font-size="14" text-anchor="end" fill="#e6edf3">1.69 hrs</text>
+<text x="696" y="372" font-size="14" text-anchor="end" fill="#e6edf3">1.37 hrs</text>
 <rect x="24" y="381" width="672" height="10" rx="5" fill="#21262d"/>
-<rect x="24" y="381" width="55.16" height="10" rx="5" fill="#58a6ff"/>
-<text x="24" y="419" font-size="14" fill="#e6edf3">QQ</text>
-<text x="696" y="419" font-size="14" text-anchor="end" fill="#e6edf3">1.41 hrs</text>
+<rect x="24" y="381" width="45.62" height="10" rx="5" fill="#58a6ff"/>
+<text x="24" y="419" font-size="14" fill="#e6edf3">IntelliJ IDEA</text>
+<text x="696" y="419" font-size="14" text-anchor="end" fill="#e6edf3">0.94 hrs</text>
 <rect x="24" y="428" width="672" height="10" rx="5" fill="#21262d"/>
-<rect x="24" y="428" width="46.02" height="10" rx="5" fill="#58a6ff"/>
-<text x="24" y="466" font-size="14" fill="#e6edf3">IntelliJ IDEA</text>
-<text x="696" y="466" font-size="14" text-anchor="end" fill="#e6edf3">0.94 hrs</text>
+<rect x="24" y="428" width="31.30" height="10" rx="5" fill="#58a6ff"/>
+<text x="24" y="466" font-size="14" fill="#e6edf3">Weixin</text>
+<text x="696" y="466" font-size="14" text-anchor="end" fill="#e6edf3">0.49 hrs</text>
 <rect x="24" y="475" width="672" height="10" rx="5" fill="#21262d"/>
-<rect x="24" y="475" width="30.68" height="10" rx="5" fill="#58a6ff"/>
-<text x="24" y="513" font-size="14" fill="#e6edf3">Weixin</text>
-<text x="696" y="513" font-size="14" text-anchor="end" fill="#e6edf3">0.94 hrs</text>
+<rect x="24" y="475" width="16.32" height="10" rx="5" fill="#58a6ff"/>
+<text x="24" y="513" font-size="14" fill="#e6edf3">KuGou</text>
+<text x="696" y="513" font-size="14" text-anchor="end" fill="#e6edf3">0.41 hrs</text>
 <rect x="24" y="522" width="672" height="10" rx="5" fill="#21262d"/>
-<rect x="24" y="522" width="30.68" height="10" rx="5" fill="#58a6ff"/>
+<rect x="24" y="522" width="13.65" height="10" rx="5" fill="#58a6ff"/>
 <text x="696" y="585" font-size="12" text-anchor="end" fill="#8b949e">Automatically updated daily</text>
 </g>
 </svg>
