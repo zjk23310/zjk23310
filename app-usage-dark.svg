@@ -2,47 +2,47 @@
 <rect x="1" y="1" width="718" height="603" rx="12" fill="#0d1117" stroke="#30363d"/>
 <g font-family="Segoe UI, Arial, sans-serif">
 <text x="24" y="36" font-size="22" font-weight="600" fill="#e6edf3">Weekly App Usage</text>
-<text x="24" y="60" font-size="13" fill="#8b949e">2026-12-15 — 2026-12-21 | ManicTime</text>
+<text x="24" y="60" font-size="13" fill="#8b949e">2026-12-17 — 2026-12-23 | ManicTime</text>
 <text x="24" y="90" font-size="14" fill="#e6edf3">Microsoft Edge</text>
-<text x="696" y="90" font-size="14" text-anchor="end" fill="#e6edf3">12.57 hrs</text>
+<text x="696" y="90" font-size="14" text-anchor="end" fill="#e6edf3">12.59 hrs</text>
 <rect x="24" y="99" width="672" height="10" rx="5" fill="#21262d"/>
 <rect x="24" y="99" width="672.00" height="10" rx="5" fill="#58a6ff"/>
 <text x="24" y="137" font-size="14" fill="#e6edf3">Codex</text>
-<text x="696" y="137" font-size="14" text-anchor="end" fill="#e6edf3">10.73 hrs</text>
+<text x="696" y="137" font-size="14" text-anchor="end" fill="#e6edf3">10.76 hrs</text>
 <rect x="24" y="146" width="672" height="10" rx="5" fill="#21262d"/>
-<rect x="24" y="146" width="573.63" height="10" rx="5" fill="#58a6ff"/>
+<rect x="24" y="146" width="574.32" height="10" rx="5" fill="#58a6ff"/>
 <text x="24" y="184" font-size="14" fill="#e6edf3">RemNote</text>
-<text x="696" y="184" font-size="14" text-anchor="end" fill="#e6edf3">6.10 hrs</text>
+<text x="696" y="184" font-size="14" text-anchor="end" fill="#e6edf3">7.83 hrs</text>
 <rect x="24" y="193" width="672" height="10" rx="5" fill="#21262d"/>
-<rect x="24" y="193" width="326.11" height="10" rx="5" fill="#58a6ff"/>
+<rect x="24" y="193" width="417.93" height="10" rx="5" fill="#58a6ff"/>
 <text x="24" y="231" font-size="14" fill="#e6edf3">Super Productivity</text>
-<text x="696" y="231" font-size="14" text-anchor="end" fill="#e6edf3">4.98 hrs</text>
+<text x="696" y="231" font-size="14" text-anchor="end" fill="#e6edf3">4.68 hrs</text>
 <rect x="24" y="240" width="672" height="10" rx="5" fill="#21262d"/>
-<rect x="24" y="240" width="266.23" height="10" rx="5" fill="#58a6ff"/>
+<rect x="24" y="240" width="249.80" height="10" rx="5" fill="#58a6ff"/>
 <text x="24" y="278" font-size="14" fill="#e6edf3">Obsidian</text>
-<text x="696" y="278" font-size="14" text-anchor="end" fill="#e6edf3">3.94 hrs</text>
+<text x="696" y="278" font-size="14" text-anchor="end" fill="#e6edf3">4.60 hrs</text>
 <rect x="24" y="287" width="672" height="10" rx="5" fill="#21262d"/>
-<rect x="24" y="287" width="210.63" height="10" rx="5" fill="#58a6ff"/>
-<text x="24" y="325" font-size="14" fill="#e6edf3">WPS Office</text>
-<text x="696" y="325" font-size="14" text-anchor="end" fill="#e6edf3">1.87 hrs</text>
+<rect x="24" y="287" width="245.53" height="10" rx="5" fill="#58a6ff"/>
+<text x="24" y="325" font-size="14" fill="#e6edf3">DeepSeek Harness</text>
+<text x="696" y="325" font-size="14" text-anchor="end" fill="#e6edf3">1.89 hrs</text>
 <rect x="24" y="334" width="672" height="10" rx="5" fill="#21262d"/>
-<rect x="24" y="334" width="99.97" height="10" rx="5" fill="#58a6ff"/>
-<text x="24" y="372" font-size="14" fill="#e6edf3">DeepSeek Harness</text>
-<text x="696" y="372" font-size="14" text-anchor="end" fill="#e6edf3">1.30 hrs</text>
+<rect x="24" y="334" width="100.88" height="10" rx="5" fill="#58a6ff"/>
+<text x="24" y="372" font-size="14" fill="#e6edf3">Play</text>
+<text x="696" y="372" font-size="14" text-anchor="end" fill="#e6edf3">1.80 hrs</text>
 <rect x="24" y="381" width="672" height="10" rx="5" fill="#21262d"/>
-<rect x="24" y="381" width="69.50" height="10" rx="5" fill="#58a6ff"/>
+<rect x="24" y="381" width="96.08" height="10" rx="5" fill="#58a6ff"/>
 <text x="24" y="419" font-size="14" fill="#e6edf3">QQ</text>
-<text x="696" y="419" font-size="14" text-anchor="end" fill="#e6edf3">1.24 hrs</text>
+<text x="696" y="419" font-size="14" text-anchor="end" fill="#e6edf3">1.54 hrs</text>
 <rect x="24" y="428" width="672" height="10" rx="5" fill="#21262d"/>
-<rect x="24" y="428" width="66.29" height="10" rx="5" fill="#58a6ff"/>
-<text x="24" y="466" font-size="14" fill="#e6edf3">哔哩哔哩</text>
-<text x="696" y="466" font-size="14" text-anchor="end" fill="#e6edf3">1.09 hrs</text>
+<rect x="24" y="428" width="82.20" height="10" rx="5" fill="#58a6ff"/>
+<text x="24" y="466" font-size="14" fill="#e6edf3">MarkText</text>
+<text x="696" y="466" font-size="14" text-anchor="end" fill="#e6edf3">1.28 hrs</text>
 <rect x="24" y="475" width="672" height="10" rx="5" fill="#21262d"/>
-<rect x="24" y="475" width="58.27" height="10" rx="5" fill="#58a6ff"/>
-<text x="24" y="513" font-size="14" fill="#e6edf3">MarkText</text>
-<text x="696" y="513" font-size="14" text-anchor="end" fill="#e6edf3">0.92 hrs</text>
+<rect x="24" y="475" width="68.32" height="10" rx="5" fill="#58a6ff"/>
+<text x="24" y="513" font-size="14" fill="#e6edf3">Weixin</text>
+<text x="696" y="513" font-size="14" text-anchor="end" fill="#e6edf3">1.13 hrs</text>
 <rect x="24" y="522" width="672" height="10" rx="5" fill="#21262d"/>
-<rect x="24" y="522" width="49.18" height="10" rx="5" fill="#58a6ff"/>
+<rect x="24" y="522" width="60.31" height="10" rx="5" fill="#58a6ff"/>
 <text x="696" y="585" font-size="12" text-anchor="end" fill="#8b949e">Automatically updated daily</text>
 </g>
 </svg>
